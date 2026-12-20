@@ -11,7 +11,7 @@ Bu klasör, kitap özetlerinin **bir adım ötesindeki** üretim odaklı doküma
 | # | Doküman | Konu | Hedef Okuyucu |
 |---|---|---|---|
 | 1 | [Latency Numaraları & Kapasite Matematiği](latency-numbers-ve-kapasite-matematigi.md) | Jeff Dean tablosu, Little's Law, p99 tail-at-scale, kapasite sizing | Senior+ |
-| 2 | [Postmortem Arşivi](postmortem-arsivi.md) | 20 ünlü kesinti yapılandırılmış analizi | Tüm seviye |
+| 2 | [Postmortem Arşivi](postmortem-arsivi.md) | 19 ünlü kesinti + 1 pozitif örnek, birincil kaynaklı analiz | Tüm seviye |
 | 3 | [Karar Çerçevesi Matrisleri](karar-cercevesi-matrisleri.md) | DB seçimi, sync/async, monolith/microservice, build/buy, cache | Staff+ |
 | 4 | [API Tasarım Derinliği](api-tasarim-derinligi.md) | Idempotency, pagination, RFC 9457, versioning, rate limiting, webhook | Senior+ |
 | 5 | [Staff+ Yazma Kültürü](staff-yazma-kulturu.md) | Design Doc, ADR, RFC, 6-pager, PRFAQ, postmortem | Staff+ |

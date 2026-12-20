@@ -81,8 +81,8 @@ Kitap özetlerinin ötesinde, üretim odaklı, sayısal ve karar-verme kılavuzl
 
 | Doküman | İçerik |
 |--------|--------|
-| [Latency Numaraları & Kapasite Matematiği](pratik/latency-numbers-ve-kapasite-matematigi.md) | Latency merdiveni, Little's Law, kuyruk eğrisi, tail-at-scale, coordinated omission, kapasite vakaları |
-| [Postmortem Arşivi](pratik/postmortem-arsivi.md) | 20 ünlü kesinti yapılandırılmış (Knight Capital → CrowdStrike 2024) |
+| [Latency Numaraları & Kapasite Matematiği](pratik/latency-numbers-ve-kapasite-matematigi.md) | Jeff Dean tablosu, Little's Law, p99 tail-at-scale, sizing |
+| [Postmortem Arşivi](pratik/postmortem-arsivi.md) | 19 ünlü kesinti + 1 pozitif örnek, birincil kaynaklı (Knight Capital 2012 → Cloudflare 2025) |
 | [Karar Çerçevesi Matrisleri](pratik/karar-cercevesi-matrisleri.md) | DB, sync/async, monolith/microservice, build/buy, cache |
 | [API Tasarım Derinliği](pratik/api-tasarim-derinligi.md) | Idempotency, pagination, RFC 9457, rate limiting, webhook |
 | [Staff+ Yazma Kültürü](pratik/staff-yazma-kulturu.md) | Design Doc, ADR, RFC, 6-pager, PRFAQ, postmortem disiplini |
